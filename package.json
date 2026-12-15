@@ -7,11 +7,11 @@
   "author": "konglong-xiao",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/konglong-xiao/desktop.git"
+    "url": "git+https://github.com/konglong-xiao/dsh-session-delete.git"
   },
-  "homepage": "https://github.com/konglong-xiao/desktop#readme",
+  "homepage": "https://github.com/konglong-xiao/dsh-session-delete#readme",
   "bugs": {
-    "url": "https://github.com/konglong-xiao/desktop/issues"
+    "url": "https://github.com/konglong-xiao/dsh-session-delete/issues"
   },
   "keywords": [
     "dsh",

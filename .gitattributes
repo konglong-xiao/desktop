@@ -1,0 +1,5 @@
+# 统一用 LF，避免 Windows 检出后整仓出现换行符差异。
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary

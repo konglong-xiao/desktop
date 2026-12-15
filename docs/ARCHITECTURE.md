@@ -360,4 +360,4 @@ workspace.sessionIds -> candidateMatches(id, workspace.path)
 | `icon.svg` | — | 插件图标 |
 | `LICENSE` | — | MIT，作者 konglong-xiao |
 
-仓库：<https://github.com/konglong-xiao/desktop>　版本：`1.2.0`　许可证：MIT
+仓库：<https://github.com/konglong-xiao/dsh-session-delete>　版本：`1.2.0`　许可证：MIT
