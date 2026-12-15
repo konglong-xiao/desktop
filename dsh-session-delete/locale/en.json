@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Delete or move conversations",
+    "description": "Adds a delete button to every conversation row in a workspace's sidebar list, and lets you drag a conversation onto another workspace to move it there. Delete shows what will be removed (session log files and size) and then permanently deletes the session log directory and its projection cache. Move rewrites the conversation's recorded working directory, relocates its log directory, re-accounts it under the target workspace, and re-mounts the task-pinned provider it uses, so the conversation keeps working in its new workspace after a restart.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

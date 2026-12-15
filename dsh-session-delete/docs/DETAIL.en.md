@@ -1,0 +1,1 @@
+![Delete or move conversations: row delete and drag-to-move](preview.svg)

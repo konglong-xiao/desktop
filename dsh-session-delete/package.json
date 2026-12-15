@@ -1,0 +1,54 @@
+{
+  "name": "@konglong-xiao/dsh-session-delete",
+  "version": "1.2.0",
+  "description": "Delete a DSH conversation permanently, or drag it to another workspace — and keep talking to it after the move.",
+  "type": "module",
+  "license": "MIT",
+  "author": "konglong-xiao",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/konglong-xiao/desktop.git"
+  },
+  "homepage": "https://github.com/konglong-xiao/desktop#readme",
+  "bugs": {
+    "url": "https://github.com/konglong-xiao/desktop/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "workspace",
+    "sidebar"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

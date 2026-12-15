@@ -1,0 +1,9 @@
+# dsh-session-delete —— 永久删除对话，或把对话拖到另一个工作区。
+#
+# 宿主半侧注册 /plugins/dsh-session-delete/{inspect,delete,move,remount} 四条路由，
+# 客户端半侧在侧边栏会话行上挂删除按钮，并接管「会话行拖到其它工作区分组」的拖放。
+# 两半同属一个 bundle。
+- insert:
+    - id: dsh-session-delete
+      name: '@konglong-xiao/dsh-session-delete'
+      config: {}
